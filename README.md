@@ -1,0 +1,2 @@
+# Visual-SCode
+Dinámico
